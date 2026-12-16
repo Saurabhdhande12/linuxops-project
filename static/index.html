@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinuxOps | Server Health</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div><span class="eyebrow">SRE OPERATIONS</span><h1>LinuxOps <span>Control Center</span></h1></div><div class="live"><i></i> LIVE MONITORING</div></header>
+<main>
+  <section class="hero"><div><p class="eyebrow">INFRASTRUCTURE OVERVIEW</p><h2>Server health at a glance</h2><p class="muted">Automated Linux telemetry collected by Bash.</p></div><div class="host"><small>HOSTNAME</small><strong id="hostname">Loading…</strong><small id="updated">Waiting for metrics</small></div></section>
+  <section class="cards">
+    <article class="metric"><div class="metric-head">CPU UTILIZATION <span>◉</span></div><strong id="cpu">--%</strong><div class="track"><div id="cpu-bar" class="fill"></div></div><small>Processor usage</small></article>
+    <article class="metric"><div class="metric-head">MEMORY UTILIZATION <span>▦</span></div><strong id="memory">--%</strong><div class="track"><div id="memory-bar" class="fill"></div></div><small>RAM usage</small></article>
+    <article class="metric"><div class="metric-head">ROOT DISK USAGE <span>▤</span></div><strong id="disk">--%</strong><div class="track"><div id="disk-bar" class="fill"></div></div><small>Filesystem capacity</small></article>
+  </section>
+  <section class="lower">
+    <article class="panel"><div class="panel-title"><h3>Service health</h3><span class="muted">SYSTEM CHECKS</span></div><div id="services" class="services"><p class="muted">Collecting service status…</p></div></article>
+    <article class="panel"><div class="panel-title"><h3>System information</h3><span class="muted">HOST DETAILS</span></div><div class="info"><span>Uptime</span><strong id="uptime">--</strong><span>Agent status</span><strong id="agent">Starting</strong><span>Last collection</span><strong id="timestamp">--</strong></div></article>
+  </section>
+  <footer>LinuxOps • Bash-powered monitoring • Auto-refresh every 10 seconds</footer>
+</main><script src="/app.js"></script>
+</body></html>
