@@ -9,8 +9,8 @@ A learning project combining Bash-based Linux telemetry, a Flask dashboard, Dock
 ```bash
 sudo apt update
 sudo apt install -y python3 python3-venv git
-git clone https://github.com/YOUR_GITHUB_USERNAME/linuxops.git
-cd linuxops
+git clone https://github.com/Saurabhdhande12/linuxops-project.git
+cd linuxops-project
 chmod +x monitor.sh entrypoint.sh scripts/local-run.sh
 ./scripts/local-run.sh
 ```
