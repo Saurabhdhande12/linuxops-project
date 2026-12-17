@@ -49,7 +49,7 @@ jobs:
         env:
           IMAGE: ghcr.io/saurabhdhande12/linuxops:${{ github.sha }}
         run: |
-tags: ghcr.io/saurabhdhande12/linuxops:${{ github.sha }}          sed -i "s|image: .*|image: ${IMAGE}|" k8s/deployment.yaml
+          sed -i "s|image: .*|image: ${IMAGE}|" k8s/deployment.yaml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add k8s/deployment.yaml
