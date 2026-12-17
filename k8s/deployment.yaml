@@ -15,8 +15,8 @@ spec:
     spec:
       containers:
         - name: linuxops
-          image: ghcr.io/YOUR_GITHUB_USERNAME/linuxops:latest
-          imagePullPolicy: Always
+          image: linuxops:v1
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
           env:
