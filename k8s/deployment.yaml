@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: linuxops
-          image: linuxops:v1
+          image: ghcr.io/saurabhdhande12/linuxops:4ba1f04db8863960db769f34238b27e5e84d0db6
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
